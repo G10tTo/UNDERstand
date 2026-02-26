@@ -1,0 +1,21 @@
+.main-header {
+  width: 100%;
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 100;
+}
+
+.content {
+  margin: 3.5rem auto 0;
+  padding: 1rem;
+  width: 100%;
+  max-width: 1200px;
+}
+
+@media (min-width: 768px) {
+  .content {
+    margin: 3.5rem auto 0;
+    padding: 1rem 2rem;
+  }
+}
